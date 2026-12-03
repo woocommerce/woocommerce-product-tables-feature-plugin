@@ -9,7 +9,7 @@
   },
   "require-dev": {
     "phpunit/phpunit": "8.3.5",
-    "woocommerce/woocommerce-sniffs": "0.0.9"
+    "woocommerce/woocommerce-sniffs": "2.0.0"
   },
   "scripts": {
     "test": [
@@ -30,6 +30,11 @@
       "test": "Run unit tests",
       "phpcs": "Analyze code against the WordPress coding standards with PHP_CodeSniffer",
       "phpcbf": "Fix coding standards warnings/errors automatically with PHP Code Beautifier"
+    }
+  },
+  "config": {
+    "allow-plugins": {
+      "dealerdirect/phpcodesniffer-composer-installer": true
     }
   }
 }
